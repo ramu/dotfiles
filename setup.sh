@@ -16,6 +16,12 @@ ln -sf ~/dotfiles/.claude/CLAUDE.md ~/.claude/CLAUDE.md
 # herdr の config と同じくファイル単位でリンクする。
 mkdir -p ~/.claude/hooks
 
+### antigravity (agy)
+# ~/.gemini 配下には Antigravity 自身が会話ログ・認証情報・キャッシュ等を生成するため、
+# ディレクトリごとではなくファイル単位でリンクする。
+mkdir -p ~/.gemini/config
+ln -sfn ~/dotfiles/.gemini/config/AGENTS.md ~/.gemini/config/AGENTS.md
+
 ### zsh
 ln -sf ~/dotfiles/.zshrc  ~/.zshrc
 ln -sf ~/dotfiles/.zshenv ~/.zshenv
